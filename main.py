@@ -1,16 +1,12 @@
 from tkinter import *
 
 def button_clicked():
-    # print(text_input.get())
     miles = int(text_input.get())
-    # print(miles)
     km = str(round(miles * 1.60934, 1))
-    # print(km)
     km_answer.config(text=km)
 
 window = Tk()
 window.title("Miles to Kilometer Converter")
-# window.minsize(500, 300)
 window.config(padx=20, pady=20)
 
 #Labels
